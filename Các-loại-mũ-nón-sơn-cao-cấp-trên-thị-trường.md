@@ -19,7 +19,6 @@ Nón sơn luôn phù hợp với mọi lứa tuổi, cho cả nam lẫn nữ v�
 Nón Sơn chuyên cung cấp các sản phẩm mũ thời trang cao cấp với nhiều mẫu mã độc đáo cho cả nam và nữ: Nón thời trang, nón kết (lưỡi trai), nón vành cao cấp, nón bảo hiểm thời trang cao cấp.. Các sản phẩm của chúng tôi, nguyên liệu đều được nhập khẩu trực tiếp từ Mỹ, Italia, Nhật Bản, Hồng Kông, Hàn Quốc, Thái Lan…
 
 ![Nón sơn 2](http://2.bp.blogspot.com/-jMxfwY71bmc/VYLQxwmJ7GI/AAAAAAAADvU/VfLejeVq7mA/s1600/Non-Son-Mu-Ket-Non-Luoi-Trai-NS-_G8J6330.jpg)
-
 _Nón sơn với các màu sác đẹp đẽ mang đậm phong cách của nón sơn_
 
 [**Nón Sơn**](http://quatang.trunglongphung.com/2015/06/non-son-lam-qua-tang-nguoi-yeu-hop-thoi-trang-2015.html) là thương hiệu mũ thời trang cao cấp Việt Nam được khách hàng cả trong và ngoài nước yêu thích. Doanh nghiệp Nón Sơn có mặt trên thị trường Việt Nam từ năm 1997. Ngay từ khi thành lập, chủ nhân của Nón Sơn đã xác định đây sẽ là mặt hàng có thị trường chấp nhận với giá cả đầy thách thức, dành riêng cho những người “sành điệu”, thích săn lùng hàng “độc”.
