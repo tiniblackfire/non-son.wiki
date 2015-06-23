@@ -22,7 +22,7 @@ Nón Sơn chuyên cung cấp các sản phẩm mũ thời trang cao cấp với 
 
 _Nón sơn với các màu sác đẹp đẽ mang đậm phong cách của nón sơn_
 
-Nón Sơn là thương hiệu mũ thời trang cao cấp Việt Nam được khách hàng cả trong và ngoài nước yêu thích. Doanh nghiệp Nón Sơn có mặt trên thị trường Việt Nam từ năm 1997. Ngay từ khi thành lập, chủ nhân của Nón Sơn đã xác định đây sẽ là mặt hàng có thị trường chấp nhận với giá cả đầy thách thức, dành riêng cho những người “sành điệu”, thích săn lùng hàng “độc”.
+[Nón Sơn](http://quatang.trunglongphung.com/2015/06/non-son-lam-qua-tang-nguoi-yeu-hop-thoi-trang-2015.html) là thương hiệu mũ thời trang cao cấp Việt Nam được khách hàng cả trong và ngoài nước yêu thích. Doanh nghiệp Nón Sơn có mặt trên thị trường Việt Nam từ năm 1997. Ngay từ khi thành lập, chủ nhân của Nón Sơn đã xác định đây sẽ là mặt hàng có thị trường chấp nhận với giá cả đầy thách thức, dành riêng cho những người “sành điệu”, thích săn lùng hàng “độc”.
 
 Doanh nghiệp Nón Sơn chuyên sản xuất và mua bán các loại nón, mũ cao cấp và những sản phẩm dành cho phái đẹp như hoa vải cài áo, khăn quàng cổ… Trong đó, Nón Sơn đặc biệt chú trọng tới sản phẩm mũ thời trang dành cho cả nam và nữ ở mọi lứa tuổi.
 
